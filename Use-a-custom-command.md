@@ -36,3 +36,8 @@ let g:gv_custom_cmd = 'Start! %s'
 ```
 let g:gv_custom_cmd = ['!xterm -e "%s" &', 1]
 ```
+
+### [Neoterm](https://github.com/kassio/neoterm) Neovim's plugin
+```
+let g:gv_custom_cmd = 'T clear && %s':
+```
